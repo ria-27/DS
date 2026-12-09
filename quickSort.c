@@ -5,6 +5,17 @@
 //Place pivot in its correct position
 //Recursively sort the left subarray
 //Recursively sort the right subarray
+
+/*Choose Pivot
+↓
+Partition
+↓
+Choose new pivots in left and right parts
+↓
+Partition again
+↓
+Repeat until subarrays have 0 or 1 element
+*/
 #include <stdio.h>
 void quickSort(int arr[], int low, int high);
 int partition(int arr[], int low, int high);
